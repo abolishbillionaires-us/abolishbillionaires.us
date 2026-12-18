@@ -1,3 +1,3 @@
 # AbolishBillionaires.us
 
-A tax plan that would abolish billionaires in The United States. 🇺🇸
+A tax plan that would abolish billionaires in the United States. 🇺🇸
