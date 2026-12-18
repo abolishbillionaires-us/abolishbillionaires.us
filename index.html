@@ -4,43 +4,62 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="format-detection" content='telephone=no'>
-    <meta name="description" content="A tax plan that would abolish billionaires in The United States. 🇺🇸">
+    <meta name="description" content="A tax plan that would abolish billionaires in the United States. 🇺🇸">
     <title>Abolish Billionaires</title>
+    <link rel="canonical" href="https://abolishbillionaires.us/">
     <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://abolishbillionaires.us/">
+    <meta property="og:title" content="Abolish Billionaires">
+    <meta property="og:description" content="A tax plan that would abolish billionaires in the United States. 🇺🇸">
+    <meta property="og:image" content="https://abolishbillionaires.us/social.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Abolish Billionaires: a tax plan that would abolish billionaires in the United States.">
+    <meta name="twitter:card" content="summary_large_image">
     <style>
       html {
         -webkit-text-size-adjust: 100%;
       }
       body {
-        font: 300 18px/180% Georgia, Times, Times New Roman, serif;
+        max-width: 48em; /* keeps lines to a comfortable reading length */
+        margin: 8px auto;
+        padding: 0 8px;
+        font: 18px/1.8 Georgia, Times, Times New Roman, serif;
         background-color: #c9d9c9;
-        background-image: url('monopoly.jpg');
-        background-position: center;
-        -webkit-background-size: cover;
-        -moz-background-size: cover;
-        -o-background-size: cover;
-        background-size: cover;
       }
-      strong {
-        font-weight: bold;
+      /* the image sits on a fixed layer so it's sized to the screen instead of the whole page (iOS ignores background-attachment: fixed) */
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        z-index: -1;
+        background: url('monopoly.jpg') center / cover;
+      }
+      h1, h2 {
+        margin-left: 15px;
+        margin-right: 15px;
+        font-weight: normal;
+        line-height: 1.3;
       }
       h1 {
-        display: block;
         font-size: 180%;
-        font-weight: 100;
       }
       h2 {
-        display: block;
         font-size: 150%;
-        font-weight: 100;
       }
-      h3 {
-        display: block;
-        font-size: 110%;
-        font-weight: 100;
-      }
-      p, li, button {
+      p, form, details {
         margin: 15px;
+      }
+      details p {
+        margin: 15px 0;
+      }
+      input, button {
+        font: inherit;
       }
       a:link, a:active, a:visited {
         color: #000;
@@ -60,7 +79,7 @@
   <body>
     <main>
       <h1>Abolish Billionaires</h1>
-      <p>You may have heard the popular slogan "abolish billionaires" repeated from time to time. But what does that actually mean from a policy perspective? Different people mean different things when they say it, but few people have clearly laid out a specific definition. This document exists to offer one specific definition in the form of a tax policy proposal that if implemented will effectively abolish billionaires.</p>
+      <p>You may have heard the popular slogan "abolish billionaires" repeated from time to time. But what does that actually mean from a policy perspective? Different people mean different things when they say it, but few people have clearly laid out a specific definition. This document exists to offer one specific definition in the form of a tax policy proposal that, if implemented, will effectively abolish billionaires.</p>
       <p>A <a href="https://en.wikipedia.org/wiki/Progressive_tax">progressive</a> annual <a href="https://en.wikipedia.org/wiki/Wealth_tax">wealth tax</a> can be used to effectively abolish billionaires. One straightforward approach would be to levy escalating tax brackets starting at 0.1% for wealth over $1 million which increase by another 0.1% for each additional $1 million in net worth up to 100% for amounts above $1 billion.</p>
       <p>If this tax proposal is adopted, here are some example annual wealth taxes that would be levied at various net worths:</p>
       <ul>
@@ -87,41 +106,45 @@
       <p>Because every dollar above $1 billion is taxed at 100%, no one could keep more than $500.5 million of net worth after paying the tax each year. It wouldn't be completely impossible to be a billionaire under a tax system like this, but it would require roughly doubling that $500.5 million in a single year before the next assessment, so billionaires would be extremely rare. As such, wealth inequality will be reduced dramatically if this proposal is adopted.</p>
       <div id="js-only-area"></div>
       <h2>But what about—?</h2>
-      <p>Enforceability questions, capital flight questions, constitutionality questions, etc. The political questions surrounding implementing a wealth tax have been debated ad nauseum, and there are answers to these questions. The IRS can be funded better to enforce this, laws can be passed to prevent capital flight, the Constitution can be amended if absolutely necessary, etc. These are solvable problems if the electorate wants this badly enough.</p>
+      <p>Enforceability questions, capital flight questions, constitutionality questions, etc. The political questions surrounding implementing a wealth tax have been debated ad nauseam, and there are answers to these questions. The IRS can be funded better to enforce this, laws can be passed to prevent capital flight, the Constitution can be amended if absolutely necessary, etc. These are solvable problems if the electorate wants this badly enough.</p>
       <h2>How to make this happen</h2>
       <p>We need to move the <a href="https://en.wikipedia.org/wiki/Overton_window">Overton window</a> on this proposal from unthinkably radical to mainstream and popular. For now that means sharing this document with as many people as possible and persuading them that it is sensible and necessary. The more people we get to take this idea seriously, the more likely it will be that we can get elected officials to take it seriously.</p>
-      <footer>
-        <aside>
-          <p><small>This document was made with love ❤️ for a country which will some day live up to the values it aspires to. 🇺🇸</small></p>
-          <p><small>Thanks to "HarshLight" for the <a href="https://www.flickr.com/photos/harshlight/3236314938/">background image</a>.</small></p>
-          <p><small>See previous revisions, planned future revisions, propose edits, and discuss this document <a href="https://github.com/abolishbillionaires-us/abolishbillionaires.us">on GitHub</a>.</small></p>
-          <p><small>If you like abolishing things that shouldn't exist in the United States, take a look at <a href="https://abolishmalapportionment.us">Abolish Malapportionment</a> as well.</small></p>
-        </aside>
-      </footer>
     </main>
+    <footer>
+      <p>This document was made with love ❤️ for a country which will someday live up to the values it aspires to. 🇺🇸</p>
+      <p>Thanks to "HarshLight" for the background image, <a href="https://www.flickr.com/photos/harshlight/3236314938/">"Monopoly in the Park"</a>, used under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> and faded from the original.</p>
+      <p>See previous revisions, planned future revisions, propose edits, and discuss this document <a href="https://github.com/abolishbillionaires-us/abolishbillionaires.us">on GitHub</a>.</p>
+      <p>If you like abolishing things that shouldn't exist in the United States, take a look at <a href="https://abolishmalapportionment.us">Abolish Malapportionment</a> as well.</p>
+    </footer>
     <script>
       document.querySelector('#js-only-area').innerHTML = `
         <h2 id="calculator">How much wealth tax would you owe?</h2>
-        <p>If you want to see how much wealth tax someone would owe under this tax system based on their net worth, tap this button and type their net worth:</p>
-        <button>Calculate wealth tax</button>
-        <output></output>
+        <p>If you want to see how much wealth tax someone would owe under this tax system, enter their net worth below:</p>
+        <form id="calculator-form">
+          <label for="net-worth">Net worth:</label>
+          <input id="net-worth" value="$1,000,000,000" spellcheck="false">
+          <button>Calculate wealth tax</button>
+        </form>
+        <p><output id="calculator-result" for="net-worth"></output></p>
+        <div id="calculator-breakdown"></div>
       `
-      document.querySelector('button').addEventListener('click', () => {
-        const output = document.querySelector('output')
-        const input = window.prompt('How much net worth does the taxpayer have?', '$1,000,000,000')
-        if (input === null) return // user pressed cancel
 
-        // accepts things like "1000000", "$1,000,000", "$1,000,000.00", "-$50,000", and "$-50,000"
-        const match = input.match(/^\s*(-?)\s*\$?\s*(-?)\s*([\d,]+)(\.\d*)?\s*$/)
-        const netWorth = match ? Number((match[1] || match[2]) + match[3].replaceAll(',', '')) : NaN
-        if (!Number.isSafeInteger(netWorth)) {
-          output.innerHTML = `<p>${match ? 'That number is too large to calculate.' : 'Please enter a net worth as a dollar amount, e.g. $1,000,000,000.'}</p>`
-          return
-        }
+      const million = 1000000
+      const suffixes = { k: 1e3, thousand: 1e3, m: 1e6, million: 1e6, b: 1e9, bn: 1e9, billion: 1e9, t: 1e12, tn: 1e12, trillion: 1e12 }
 
-        const million = 1000000
+      // accepts things like "1000000", "$1,000,000", "$1,000,000.00", "-$50,000", "$-50,000", "$2.5 billion", and "500M"
+      // returns null if the input isn't a dollar amount
+      function parseNetWorth (input) {
+        const match = input.trim().match(/^(-?)\s*\$?\s*(-?)\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)\s*(k|thousand|m|million|b|bn|billion|t|tn|trillion)?$/i)
+        if (!match || (match[1] && match[2])) return null
+        const amount = Math.round(Number(match[3].replaceAll(',', '')) * (suffixes[match[4]?.toLowerCase()] ?? 1))
+        return match[1] || match[2] ? -amount : amount
+      }
+
+      // splits a net worth into its tax brackets and adds up the tax owed on each
+      function calculateWealthTax (netWorth) {
+        const brackets = []
         let totalTax = 0
-        let taxBracketsHTML = ''
         for (let i = 0; i < netWorth; i = i + million) {
           const millionsBelow = i / million
           const rate = Math.min(millionsBelow / 1000, 1) // 0.1% more for each additional million, up to 100%
@@ -129,23 +152,42 @@
           // everything above $1 billion is taxed at 100%, so combine it into one row instead of one row per million
           const uBound = rate >= 1 ? netWorth : Math.min(i + million, netWorth)
           // round each row to the nearest dollar so the rows add up exactly to the total
-          const taxOnThisBracket = rate >= 1 ? uBound - lBound : Math.round((uBound - lBound) * millionsBelow / 1000)
-          totalTax += taxOnThisBracket
-          taxBracketsHTML += `<li>Tax on $${format(lBound)} to $${format(uBound)} of net worth: $${format(taxOnThisBracket)} (${(rate * 100).toFixed(1)}%)</li>`
+          const tax = rate >= 1 ? uBound - lBound : Math.round((uBound - lBound) * millionsBelow / 1000)
+          totalTax += tax
+          brackets.push({ lBound, uBound, rate, tax })
           if (rate >= 1) break
         }
+        return { totalTax, brackets }
+      }
 
-        output.innerHTML = `
-          <p>Net worth: <strong>${netWorth < 0 ? '-' : ''}$${format(Math.abs(netWorth))}</strong></p>
-          <p>Wealth tax: <strong>$${format(totalTax)}</strong></p>
-          ${taxBracketsHTML ? `<h3>Full breakdown of tax brackets:</h3><ol>${taxBracketsHTML}</ol>` : '<p>No wealth tax is owed on a net worth of zero or less.</p>'}
-          <p><small>Note: all figures are rounded to the nearest dollar.</small></p>
-          <p>↑ <a href="#calculator">Back to top</a></p>
-        `
+      function formatDollars (num) {
+        return `${num < 0 ? '-' : ''}$${Math.abs(Math.round(num)).toLocaleString('en-US')}`
+      }
 
-        function format (num) {
-          return Math.round(num).toLocaleString('en-US')
+      const netWorthInput = document.querySelector('#net-worth')
+      const result = document.querySelector('#calculator-result')
+      const breakdown = document.querySelector('#calculator-breakdown')
+      document.querySelector('#calculator-form').addEventListener('submit', event => {
+        event.preventDefault()
+        breakdown.innerHTML = ''
+        const netWorth = parseNetWorth(netWorthInput.value)
+        if (netWorth === null) {
+          result.textContent = 'Please enter a net worth as a dollar amount, e.g. $1,000,000,000 or $1 billion.'
+          return
         }
+        if (!Number.isSafeInteger(netWorth)) {
+          result.textContent = 'That number is too large to calculate.'
+          return
+        }
+
+        const { totalTax, brackets } = calculateWealthTax(netWorth)
+        // keep the <output> short: screen readers read all of it aloud whenever it changes, so the long breakdown goes outside it
+        result.innerHTML = `Net worth: <strong>${formatDollars(netWorth)}</strong><br>Wealth tax: <strong>${formatDollars(totalTax)}</strong>`
+        const rows = brackets.map(b => `<li>Tax on ${formatDollars(b.lBound)} to ${formatDollars(b.uBound)} of net worth: ${formatDollars(b.tax)} (${(b.rate * 100).toFixed(1)}%)</li>`).join('')
+        breakdown.innerHTML = `
+          ${rows ? `<details><summary>Full breakdown of tax brackets</summary><ol>${rows}</ol><p>↑ <a href="#calculator">Back to calculator</a></p></details>` : '<p>No wealth tax is owed on a net worth of zero or less.</p>'}
+          <p><small>Note: all figures are rounded to the nearest dollar.</small></p>
+        `
       })
     </script>
   </body>
